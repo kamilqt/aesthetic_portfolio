@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camille R. Ramilo - Graphic Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #ff69b4, #ff1493, #dc143c);
+            min-height: 100vh;
+        }
+        
+        .demure-font {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+        
+        .slay-font {
+            font-family: 'Dancing Script', cursive;
+            font-weight: 600;
+        }
+        
+        .classy-font {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+        
+        .barbie-gradient {
+            background: linear-gradient(135deg, #ff69b4, #ff1493);
+        }
+        
+        .barbie-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 105, 180, 0.3);
+        }
+        
+        .sparkle {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .sparkle::before {
+            content: '✨';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 1.2rem;
+            animation: sparkle 2s infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes twirl {
+            0% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(90deg) scale(1.05); }
+            50% { transform: rotate(180deg) scale(1.1); }
+            75% { transform: rotate(270deg) scale(1.05); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        @keyframes glitter {
+            0%, 100% { opacity: 0.8; transform: scale(1) rotate(0deg); }
+            25% { opacity: 1; transform: scale(1.2) rotate(90deg); }
+            50% { opacity: 0.6; transform: scale(0.8) rotate(180deg); }
+            75% { opacity: 1; transform: scale(1.1) rotate(270deg); }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .twirl-animation {
+            animation: twirl 4s ease-in-out infinite;
+        }
+        
+        .shimmer-text {
+            background: linear-gradient(90deg, #ff69b4, #ffffff, #ff1493, #ffffff, #ff69b4);
+            background-size: 200% 100%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 3s ease-in-out infinite;
+        }
+        
+        .heartbeat {
+            animation: heartbeat 2s ease-in-out infinite;
+        }
+        
+        .glitter-effect {
+            position: relative;
+        }
+        
+        .glitter-effect::after {
+            content: '✨💎✨';
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 0.8rem;
+            animation: glitter 2s ease-in-out infinite;
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .barbie-silhouette {
+            width: 300px;
+            height: 400px;
+            background: linear-gradient(135deg, #ff69b4, #ff1493);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            position: relative;
+            margin: 0 auto;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .barbie-silhouette::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+        }
+        
+        .barbie-silhouette::after {
+            content: '👑';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+            animation: twirl 6s ease-in-out infinite;
+        }
+        
+        .btn-barbie {
+            background: linear-gradient(135deg, #ff69b4, #ff1493);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-barbie:hover {
+            background: linear-gradient(135deg, #ff1493, #dc143c);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 20, 147, 0.4);
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .nav-item {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-item:hover {
+            color: #ff1493;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="slay-font text-3xl font-bold text-pink-600 shimmer-text">CR</div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#home" class="nav-item classy-font text-gray-700 hover:text-pink-600 font-medium">Home</a>
+                    <a href="#about" class="nav-item classy-font text-gray-700 hover:text-pink-600 font-medium">About</a>
+                    <a href="#portfolio" class="nav-item classy-font text-gray-700 hover:text-pink-600 font-medium">Portfolio</a>
+                    <a href="#contact" class="nav-item classy-font text-gray-700 hover:text-pink-600 font-medium">Contact</a>
+                </div>
+                
+                <!-- Search Bar -->
+                <div class="hidden md:flex items-center">
+                    <div class="relative">
+                        <input 
+                            type="text" 
+                            placeholder="Search projects..." 
+                            class="demure-font w-64 px-4 py-2 pl-10 pr-4 border border-pink-200 rounded-full focus:outline-none focus:border-pink-500 focus:ring-2 focus:ring-pink-200 transition-all bg-white/80 backdrop-blur-sm"
+                            onkeypress="handleSearch(event)"
+                        >
+                        <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-pink-600 p-2" onclick="toggleMenu()" id="mobile-menu-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="menu-icon">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="close-icon">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="lg:hidden hidden" id="mobile-menu">
+                <div class="px-2 pt-2 pb-3 space-y-1 bg-white/95 backdrop-blur-md rounded-lg mt-2 shadow-lg border border-pink-100">
+                    <!-- Mobile Search -->
+                    <div class="px-3 py-2">
+                        <div class="relative">
+                            <input 
+                                type="text" 
+                                placeholder="Search projects..." 
+                                class="demure-font w-full px-4 py-2 pl-10 pr-4 border border-pink-200 rounded-full focus:outline-none focus:border-pink-500 focus:ring-2 focus:ring-pink-200 transition-all"
+                                onkeypress="handleSearch(event)"
+                            >
+                            <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <!-- Mobile Navigation Links -->
+                    <a href="#home" class="block px-3 py-2 rounded-md classy-font text-gray-700 hover:text-pink-600 hover:bg-pink-50 font-medium transition-colors" onclick="closeMenu()">Home</a>
+                    <a href="#about" class="block px-3 py-2 rounded-md classy-font text-gray-700 hover:text-pink-600 hover:bg-pink-50 font-medium transition-colors" onclick="closeMenu()">About</a>
+                    <a href="#portfolio" class="block px-3 py-2 rounded-md classy-font text-gray-700 hover:text-pink-600 hover:bg-pink-50 font-medium transition-colors" onclick="closeMenu()">Portfolio</a>
+                    <a href="#contact" class="block px-3 py-2 rounded-md classy-font text-gray-700 hover:text-pink-600 hover:bg-pink-50 font-medium transition-colors" onclick="closeMenu()">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left fade-in-up">
+                    <h1 class="classy-font text-6xl lg:text-8xl font-bold text-white mb-6 shimmer-text">
+                        CAMILLE R.<br>
+                        <span class="classy-font text-pink-200">RAMILO</span>
+                    </h1>
+                    <p class="demure-font text-3xl text-pink-100 mb-8 font-light glitter-effect">Graphic Designer</p>
+                    <p class="demure-font text-lg text-white/90 mb-10 leading-relaxed">
+                        Creating fabulous designs that sparkle with creativity and bring your dreams to life! ✨
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <button onclick="scrollToSection('portfolio')" class="btn-barbie classy-font text-white px-8 py-4 rounded-full font-semibold shadow-lg heartbeat">
+                            View My Work 💖
+                        </button>
+                        <button onclick="scrollToSection('contact')" class="bg-white classy-font text-pink-600 px-8 py-4 rounded-full font-semibold shadow-lg hover:bg-pink-50 transition-all">
+                            Let's Chat! 💬
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="barbie-card rounded-3xl p-8 shadow-2xl sparkle glitter-effect max-w-md">
+                        <!-- Profile Photo Placeholder -->
+                        <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-pink-300 to-pink-500 flex items-center justify-center shadow-lg">
+                            <div class="text-6xl">👩‍🎨</div>
+                        </div>
+                        
+                        <!-- Profile Info -->
+                        <div class="text-center">
+                            <h3 class="classy-font text-2xl font-bold text-gray-800 mb-2">Camille R. Ramilo</h3>
+                            <p class="slay-font text-lg text-pink-600 mb-4">Creative Visionary</p>
+                            
+                            <!-- Description -->
+                            <div class="text-left space-y-3 mb-6">
+                                <p class="demure-font text-gray-700 text-sm leading-relaxed">
+                                    <span class="font-semibold text-pink-600">✨ Passionate Designer:</span> Creating stunning visuals that tell your story
+                                </p>
+                                <p class="demure-font text-gray-700 text-sm leading-relaxed">
+                                    <span class="font-semibold text-pink-600">🎨 Creative Soul:</span> Bringing imagination to life through design
+                                </p>
+                                <p class="demure-font text-gray-700 text-sm leading-relaxed">
+                                    <span class="font-semibold text-pink-600">💖 Client-Focused:</span> Your vision is my inspiration
+                                </p>
+                                <p class="demure-font text-gray-700 text-sm leading-relaxed">
+                                    <span class="font-semibold text-pink-600">🌟 Detail-Oriented:</span> Perfection in every pixel
+                                </p>
+                            </div>
+                            
+                            <!-- Skills Tags -->
+                            <div class="flex flex-wrap gap-2 justify-center">
+                                <span class="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs font-medium">Brand Identity</span>
+                                <span class="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs font-medium">Web Design</span>
+                                <span class="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs font-medium">Print Design</span>
+                                <span class="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs font-medium">Illustrations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="slay-font text-5xl lg:text-6xl font-bold text-gray-800 mb-6 shimmer-text">About Me 💕</h2>
+                <p class="demure-font text-xl text-gray-600 max-w-3xl mx-auto">
+                    Welcome to my fabulous world of design! I'm passionate about creating stunning visuals that make hearts skip a beat.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="barbie-card rounded-2xl p-8 shadow-xl sparkle text-center glitter-effect floating">
+                    <div class="text-5xl mb-4 twirl-animation">🎨</div>
+                    <h3 class="classy-font text-xl font-semibold text-gray-800 mb-4">Creative Vision</h3>
+                    <p class="demure-font text-gray-600">Bringing imagination to life with every pixel and brushstroke</p>
+                </div>
+                
+                <div class="barbie-card rounded-2xl p-8 shadow-xl sparkle text-center glitter-effect floating" style="animation-delay: 0.5s;">
+                    <div class="text-5xl mb-4 heartbeat">✨</div>
+                    <h3 class="classy-font text-xl font-semibold text-gray-800 mb-4">Attention to Detail</h3>
+                    <p class="demure-font text-gray-600">Perfecting every element to create truly magical designs</p>
+                </div>
+                
+                <div class="barbie-card rounded-2xl p-8 shadow-xl sparkle text-center glitter-effect floating" style="animation-delay: 1s;">
+                    <div class="text-5xl mb-4 heartbeat">💖</div>
+                    <h3 class="classy-font text-xl font-semibold text-gray-800 mb-4">Client Love</h3>
+                    <p class="demure-font text-gray-600">Building beautiful relationships through stunning design work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 barbie-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="slay-font text-5xl lg:text-6xl font-bold text-white mb-6 shimmer-text">My Fabulous Work ✨</h2>
+                <p class="demure-font text-xl text-pink-100 max-w-3xl mx-auto">
+                    A collection of my most glamorous design projects that showcase creativity and style!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Fashion Magazine Cover -->
+                <div class="barbie-card rounded-2xl overflow-hidden shadow-2xl sparkle group cursor-pointer" onclick="openProject('Fashion Magazine')">
+                    <div class="h-48 bg-gradient-to-br from-pink-200 to-pink-400 flex items-center justify-center group-hover:scale-105 transition-transform relative overflow-hidden">
+                        <svg class="w-32 h-40" viewBox="0 0 120 160" fill="none">
+                            <!-- Magazine Cover -->
+                            <rect width="120" height="160" fill="url(#fashionGrad1)" rx="8"/>
+                            <!-- Fashion Model Silhouette -->
+                            <path d="M60 20 C65 20 70 25 70 30 C70 35 65 40 60 40 C55 40 50 35 50 30 C50 25 55 20 60 20 Z" fill="#fff" opacity="0.9"/>
+                            <path d="M45 45 L75 45 L72 80 L68 120 L52 120 L48 80 Z" fill="#fff" opacity="0.8"/>
+                            <path d="M48 80 L40 100 L35 140 L45 140 L50 100 Z" fill="#fff" opacity="0.7"/>
+                            <path d="M72 80 L80 100 L85 140 L75 140 L70 100 Z" fill="#fff" opacity="0.7"/>
+                            <!-- Fashion Text -->
+                            <text x="60" y="150" text-anchor="middle" fill="#fff" font-size="8" font-weight="bold">VOGUE</text>
+                            <defs>
+                                <linearGradient id="fashionGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff69b4"/>
+                                    <stop offset="100%" style="stop-color:#ff1493"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="absolute top-2 right-2 text-2xl animate-pulse">✨</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="classy-font text-xl font-semibold text-gray-800 mb-2">Fashion Magazine</h3>
+                        <p class="demure-font text-gray-600">Glamorous editorial layouts that captivate readers</p>
+                    </div>
+                </div>
+                
+                <!-- Luxury Handbag Design -->
+                <div class="barbie-card rounded-2xl overflow-hidden shadow-2xl sparkle group cursor-pointer glitter-effect" onclick="openProject('Luxury Accessories')">
+                    <div class="h-48 bg-gradient-to-br from-pink-300 to-pink-500 flex items-center justify-center group-hover:scale-105 transition-transform relative">
+                        <svg class="w-36 h-28" viewBox="0 0 140 110" fill="none">
+                            <!-- Handbag -->
+                            <ellipse cx="70" cy="80" rx="50" ry="25" fill="url(#bagGrad)" stroke="#fff" stroke-width="2"/>
+                            <rect x="30" y="55" width="80" height="35" rx="15" fill="url(#bagGrad)" stroke="#fff" stroke-width="2"/>
+                            <!-- Handle -->
+                            <path d="M45 55 Q45 35 70 35 Q95 35 95 55" stroke="#fff" stroke-width="3" fill="none"/>
+                            <!-- Buckle -->
+                            <rect x="60" y="65" width="20" height="8" rx="4" fill="#ffd700" stroke="#fff" stroke-width="1"/>
+                            <!-- Sparkles -->
+                            <circle cx="50" cy="70" r="2" fill="#ffd700" opacity="0.8"/>
+                            <circle cx="90" cy="75" r="1.5" fill="#ffd700" opacity="0.6"/>
+                            <circle cx="70" cy="85" r="1" fill="#ffd700" opacity="0.9"/>
+                            <defs>
+                                <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ffb6c1"/>
+                                    <stop offset="100%" style="stop-color:#ff69b4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="absolute top-2 right-2 text-xl twirl-animation">👜</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="classy-font text-xl font-semibold text-gray-800 mb-2">Luxury Accessories</h3>
+                        <p class="demure-font text-gray-600">Exquisite fashion accessory designs</p>
+                    </div>
+                </div>
+                
+                <!-- Perfume Bottle Design -->
+                <div class="barbie-card rounded-2xl overflow-hidden shadow-2xl sparkle group cursor-pointer glitter-effect" onclick="openProject('Beauty Products')">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center group-hover:scale-105 transition-transform relative">
+                        <svg class="w-24 h-36" viewBox="0 0 80 120" fill="none">
+                            <!-- Perfume Bottle -->
+                            <rect x="25" y="40" width="30" height="60" rx="15" fill="url(#perfumeGrad)" stroke="#fff" stroke-width="2"/>
+                            <!-- Bottle Top -->
+                            <rect x="30" y="30" width="20" height="15" rx="3" fill="#ffd700" stroke="#fff" stroke-width="1"/>
+                            <!-- Spray Nozzle -->
+                            <rect x="35" y="25" width="10" height="8" rx="2" fill="#fff"/>
+                            <!-- Liquid Inside -->
+                            <rect x="28" y="45" width="24" height="50" rx="12" fill="url(#liquidGrad)" opacity="0.7"/>
+                            <!-- Label -->
+                            <rect x="30" y="60" width="20" height="15" rx="2" fill="#fff" opacity="0.9"/>
+                            <text x="40" y="70" text-anchor="middle" fill="#ff1493" font-size="6" font-weight="bold">CHANEL</text>
+                            <!-- Sparkles -->
+                            <circle cx="20" cy="50" r="1.5" fill="#ffd700"/>
+                            <circle cx="60" cy="60" r="1" fill="#ffd700"/>
+                            <circle cx="15" cy="80" r="1.2" fill="#ffd700"/>
+                            <defs>
+                                <linearGradient id="perfumeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#fff"/>
+                                    <stop offset="100%" style="stop-color:#f8f8ff"/>
+                                </linearGradient>
+                                <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff69b4"/>
+                                    <stop offset="100%" style="stop-color:#ff1493"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="absolute top-2 right-2 text-xl heartbeat">💄</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="classy-font text-xl font-semibold text-gray-800 mb-2">Beauty Products</h3>
+                        <p class="demure-font text-gray-600">Elegant cosmetic packaging designs</p>
+                    </div>
+                </div>
+                
+                <!-- Fashion Boutique Logo -->
+                <div class="barbie-card rounded-2xl overflow-hidden shadow-2xl sparkle group cursor-pointer glitter-effect" onclick="openProject('Fashion Branding')">
+                    <div class="h-48 bg-gradient-to-br from-pink-500 to-pink-700 flex items-center justify-center group-hover:scale-105 transition-transform relative">
+                        <svg class="w-40 h-32" viewBox="0 0 160 120" fill="none">
+                            <!-- Boutique Logo Background -->
+                            <circle cx="80" cy="60" r="50" fill="url(#logoGrad)" stroke="#fff" stroke-width="3"/>
+                            <!-- Dress Silhouette -->
+                            <path d="M80 25 C85 25 90 30 90 35 L95 45 L95 85 C95 90 90 95 80 95 C70 95 65 90 65 85 L65 45 L70 35 C70 30 75 25 80 25 Z" fill="#fff" opacity="0.9"/>
+                            <!-- Dress Details -->
+                            <circle cx="75" cy="50" r="2" fill="#ff1493"/>
+                            <circle cx="85" cy="55" r="2" fill="#ff1493"/>
+                            <circle cx="80" cy="65" r="2" fill="#ff1493"/>
+                            <!-- Crown -->
+                            <path d="M70 20 L75 15 L80 20 L85 15 L90 20 L85 25 L75 25 Z" fill="#ffd700" stroke="#fff" stroke-width="1"/>
+                            <!-- Text -->
+                            <text x="80" y="110" text-anchor="middle" fill="#fff" font-size="10" font-weight="bold">BELLA ROSA</text>
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff69b4"/>
+                                    <stop offset="50%" style="stop-color:#ff1493"/>
+                                    <stop offset="100%" style="stop-color:#dc143c"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="absolute top-2 right-2 text-xl twirl-animation">👗</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="classy-font text-xl font-semibold text-gray-800 mb-2">Fashion Branding</h3>
+                        <p class="demure-font text-gray-600">Chic brand identities for fashion houses</p>
+                    </div>
+                </div>
+                
+                <!-- Jewelry Collection -->
+                <div class="barbie-card rounded-2xl overflow-hidden shadow-2xl sparkle group cursor-pointer glitter-effect" onclick="openProject('Jewelry Design')">
+                    <div class="h-48 bg-gradient-to-br from-pink-600 to-pink-800 flex items-center justify-center group-hover:scale-105 transition-transform relative">
+                        <svg class="w-36 h-32" viewBox="0 0 140 120" fill="none">
+                            <!-- Necklace -->
+                            <ellipse cx="70" cy="40" rx="45" ry="15" fill="none" stroke="#ffd700" stroke-width="3"/>
+                            <!-- Pendant -->
+                            <path d="M70 55 L75 65 L70 75 L65 65 Z" fill="url(#diamondGrad)" stroke="#fff" stroke-width="1"/>
+                            <!-- Earrings -->
+                            <circle cx="40" cy="35" r="6" fill="url(#diamondGrad)" stroke="#ffd700" stroke-width="2"/>
+                            <circle cx="100" cy="35" r="6" fill="url(#diamondGrad)" stroke="#ffd700" stroke-width="2"/>
+                            <!-- Ring -->
+                            <ellipse cx="70" cy="90" rx="12" ry="8" fill="none" stroke="#ffd700" stroke-width="3"/>
+                            <circle cx="70" cy="90" r="4" fill="url(#diamondGrad)"/>
+                            <!-- Sparkles -->
+                            <circle cx="30" cy="50" r="1.5" fill="#ffd700"/>
+                            <circle cx="110" cy="60" r="1" fill="#ffd700"/>
+                            <circle cx="50" cy="80" r="1.2" fill="#ffd700"/>
+                            <circle cx="90" cy="75" r="1.3" fill="#ffd700"/>
+                            <defs>
+                                <linearGradient id="diamondGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#fff"/>
+                                    <stop offset="50%" style="stop-color:#e6e6fa"/>
+                                    <stop offset="100%" style="stop-color:#dda0dd"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="absolute top-2 right-2 text-xl heartbeat">💎</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="classy-font text-xl font-semibold text-gray-800 mb-2">Jewelry Design</h3>
+                        <p class="demure-font text-gray-600">Sparkling jewelry collection catalogs</p>
+                    </div>
+                </div>
+                
+                <!-- Fashion App UI -->
+                <div class="barbie-card rounded-2xl overflow-hidden shadow-2xl sparkle group cursor-pointer glitter-effect" onclick="openProject('Fashion App')">
+                    <div class="h-48 bg-gradient-to-br from-pink-700 to-pink-900 flex items-center justify-center group-hover:scale-105 transition-transform relative">
+                        <svg class="w-28 h-36" viewBox="0 0 100 140" fill="none">
+                            <!-- Phone Frame -->
+                            <rect x="10" y="10" width="80" height="120" rx="15" fill="#000" stroke="#fff" stroke-width="2"/>
+                            <rect x="15" y="20" width="70" height="100" rx="8" fill="url(#appGrad)"/>
+                            <!-- App Header -->
+                            <rect x="20" y="25" width="60" height="15" rx="3" fill="#fff" opacity="0.9"/>
+                            <text x="50" y="35" text-anchor="middle" fill="#ff1493" font-size="8" font-weight="bold">STYLE</text>
+                            <!-- Fashion Items -->
+                            <rect x="25" y="45" width="20" height="25" rx="3" fill="#fff" opacity="0.8"/>
+                            <rect x="55" y="45" width="20" height="25" rx="3" fill="#fff" opacity="0.8"/>
+                            <rect x="25" y="75" width="20" height="25" rx="3" fill="#fff" opacity="0.8"/>
+                            <rect x="55" y="75" width="20" height="25" rx="3" fill="#fff" opacity="0.8"/>
+                            <!-- Bottom Navigation -->
+                            <rect x="20" y="105" width="60" height="10" rx="2" fill="#fff" opacity="0.7"/>
+                            <defs>
+                                <linearGradient id="appGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff69b4"/>
+                                    <stop offset="100%" style="stop-color:#ff1493"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="absolute top-2 right-2 text-xl twirl-animation">📱</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="classy-font text-xl font-semibold text-gray-800 mb-2">Fashion App UI</h3>
+                        <p class="demure-font text-gray-600">Stylish mobile shopping experiences</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="slay-font text-5xl lg:text-6xl font-bold text-gray-800 mb-6 shimmer-text">Let's Create Magic Together! 💫</h2>
+                <p class="demure-font text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ready to bring your vision to life? I'd love to hear about your next fabulous project!
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="barbie-card rounded-2xl p-8 shadow-xl sparkle glitter-effect floating">
+                    <h3 class="classy-font text-2xl font-semibold text-gray-800 mb-6">Get In Touch 💕</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-2xl heartbeat">📧</div>
+                            <div>
+                                <p class="classy-font font-medium text-gray-800">Email</p>
+                                <p class="demure-font text-gray-600">camille.ramilo@email.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="text-2xl twirl-animation">📱</div>
+                            <div>
+                                <p class="classy-font font-medium text-gray-800">Phone</p>
+                                <p class="demure-font text-gray-600">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="text-2xl heartbeat">📍</div>
+                            <div>
+                                <p class="classy-font font-medium text-gray-800">Location</p>
+                                <p class="demure-font text-gray-600">Available Worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="classy-font text-lg font-semibold text-gray-800 mb-4">Follow My Journey ✨</h4>
+                        <div class="flex space-x-4">
+                            <button class="btn-barbie text-white p-3 rounded-full shadow-lg heartbeat" onclick="openSocial('instagram')">📷</button>
+                            <button class="btn-barbie text-white p-3 rounded-full shadow-lg twirl-animation" onclick="openSocial('behance')">🎨</button>
+                            <button class="btn-barbie text-white p-3 rounded-full shadow-lg heartbeat" onclick="openSocial('linkedin')">💼</button>
+                            <button class="btn-barbie text-white p-3 rounded-full shadow-lg twirl-animation" onclick="openSocial('dribbble')">🏀</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="barbie-card rounded-2xl p-8 shadow-xl sparkle glitter-effect floating" style="animation-delay: 0.5s;">
+                    <h3 class="classy-font text-2xl font-semibold text-gray-800 mb-6">Send Me a Message 💌</h3>
+                    <form class="space-y-6" onsubmit="sendMessage(event)">
+                        <div>
+                            <label class="classy-font block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" class="demure-font w-full px-4 py-3 border border-pink-200 rounded-lg focus:outline-none focus:border-pink-500 transition-colors" placeholder="Your fabulous name">
+                        </div>
+                        <div>
+                            <label class="classy-font block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" class="demure-font w-full px-4 py-3 border border-pink-200 rounded-lg focus:outline-none focus:border-pink-500 transition-colors" placeholder="your.email@example.com">
+                        </div>
+                        <div>
+                            <label class="classy-font block text-gray-700 font-medium mb-2">Project Type</label>
+                            <select class="demure-font w-full px-4 py-3 border border-pink-200 rounded-lg focus:outline-none focus:border-pink-500 transition-colors">
+                                <option>Brand Identity</option>
+                                <option>Web Design</option>
+                                <option>Print Design</option>
+                                <option>Social Media</option>
+                                <option>Packaging</option>
+                                <option>Illustrations</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="classy-font block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea rows="4" class="demure-font w-full px-4 py-3 border border-pink-200 rounded-lg focus:outline-none focus:border-pink-500 transition-colors" placeholder="Tell me about your dream project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-barbie classy-font text-white py-4 rounded-lg font-semibold shadow-lg heartbeat">
+                            Send Message ✨
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="barbie-gradient py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="slay-font text-4xl font-bold text-white mb-4 shimmer-text">CAMILLE R. RAMILO</div>
+            <p class="demure-font text-pink-100 mb-6">Graphic Designer • Dream Maker • Creative Visionary</p>
+            <p class="demure-font text-pink-200 text-sm">© 2024 Camille R. Ramilo. All rights reserved. Made with 💖</p>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        function toggleMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+            
+            if (mobileMenu.classList.contains('hidden')) {
+                // Show menu
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('animate-fade-in');
+                menuIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+            } else {
+                // Hide menu
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('animate-fade-in');
+                menuIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            }
+        }
+        
+        function closeMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+            
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('animate-fade-in');
+            menuIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+        }
+        
+        function handleSearch(event) {
+            if (event.key === 'Enter') {
+                const searchTerm = event.target.value.toLowerCase();
+                if (searchTerm.trim()) {
+                    // Simulate search functionality
+                    alert(`Searching for "${searchTerm}"... ✨ This would filter portfolio projects in a real implementation!`);
+                    
+                    // Auto-scroll to portfolio section if searching
+                    scrollToSection('portfolio');
+                } else {
+                    alert('Please enter a search term! 💕');
+                }
+            }
+        }
+
+        function openProject(projectName) {
+            alert(`Opening ${projectName} project details! This would show a beautiful gallery of work. 🎨✨`);
+        }
+
+        function openSocial(platform) {
+            alert(`Opening ${platform} profile! This would link to Camille's social media. 📱💕`);
+        }
+
+        function sendMessage(event) {
+            event.preventDefault();
+            alert('Message sent! ✨ Camille will get back to you soon with some fabulous ideas! 💌');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/95');
+            } else {
+                nav.classList.remove('bg-white/95');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9805089c174abc52',t:'MTc1ODA3NDY3NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
